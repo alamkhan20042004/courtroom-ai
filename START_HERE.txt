@@ -1,0 +1,33 @@
+COURTROOM AI  |  GitHub se Vercel par deploy karein
+
+1. ZIP par right-click karein aur Extract All dabayein. Terminal, Node install ya local server ki zaroorat nahi.
+
+2. https://github.com/new kholein. Repository ka naam courtroom-ai rakhein. Private rakh sakte hain. Create repository karein. Empty repository mein “uploading an existing file” kholein. Existing repository mein Add file > Upload files use karein.
+
+3. Extracted folder ke ANDAR ki saari files aur folders ek saath browser mein drag karein. ZIP khud upload na karein. Commit changes dabayein. Repository ke main page par api, lib, public, tests, package.json aur vercel.json nazar aane chahiye. Agar sirf ek outer folder hai, Vercel Root Directory ko us folder par set karein.
+
+4. https://aistudio.google.com/apikey par apne Google account se sign in karein. Separate free-tier project select ya create karein. Create API key se key banayein. Free quota ke liye billing enable na karein. Key chat, screenshots, source code ya GitHub mein share na karein.
+
+5. https://vercel.com/new par Continue with GitHub karein. Sirf apni repository ka access dein. Import par click karein. Framework Preset = Other. Root Directory woh folder hai jahan vercel.json hai. Build Command ki zaroorat nahi. Output Directory public hai, jo vercel.json mein configured hai.
+
+6. Environment Variables mein name GEMINI_API_KEY aur value apni key paste karein. Production ke liye save karein. Deploy par click karein. Agar pehle deploy kar chuke hain to Project Settings > Environment Variables mein key add karke Deployments se Redeploy karein.
+
+7. Production link incognito window mein kholein. Test Gemini dabayein. “Gemini API connected” ke saath Rafi ka jawab aana chahiye. Agar sign-in maange to production Deployment Protection ya sharing settings check karein. Ma’am ko working public production URL dena hai.
+
+8. Demo: Mission 1 mein Rafi select karke Your question box mein likhein
+   Did you actually see what was inside Ali’s bag?
+   Ask dabayein. Gemini API label check karein. Suggested questions case file se hain.
+   Hina ko bhi question karein. Exit Still aur Badge Log select karein.
+   Your defense box mein likhein
+   The laptop was still on the desk when Ali left. What evidence shows that he returned after B-17 entered?
+   Make argument dabayein. Gemini API aur transcript mein jawab check karein.
+   Closing argument select karein. Final result mein Personal feedback dekhein.
+   Screenshots, observed results aur limitations report mein record karein.
+
+9. Troubleshooting
+   NO KEY / Set GEMINI_API_KEY = variable ki exact spelling aur Production environment check karke redeploy karein.
+   Check key = apna project aur Gemini API permission verify karein.
+   Quota = Google AI Studio mein usage check karein. Free limits khatam hone par reset ka wait karein.
+   API unavailable = api/trial.js aur lib/records.js upload hue hain ya nahi dekhein. GitHub Pages sirf frontend serve karega.
+   Evidence engine / Topic match = us answer mein live Gemini nahi chala.
+   Agar error aaye to sirf public URL aur error message share karein. Key share na karein.

@@ -1,0 +1,6 @@
+{
+  "name": "courtroom-ai-night-docket",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --check public/game.js && node tests/verify.cjs && node --test tests/api.test.js tests/flow.test.js"}
+}
